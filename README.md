@@ -19,7 +19,12 @@ them in one step.
 
 ## Using it
 
-**PSI → Implant → Safety Cylinders** (or **Solid → Create** if there is no PSI tab)
+**PSI tab → Implant panel → Safety Cylinders**
+
+The button is in the **PSI** toolbar tab of the Design workspace, not in the Solid tab. The
+add-in creates the PSI tab if it isn't there yet, and shares it with the other add-ins of
+the suite. Only if the tab can't be created does the button go to **Solid → Create**
+instead.
 
 1. Open it. By default it uses **every tagged trajectory line** in the design. To make only
    some, pick them in **Lines (optional)**.
@@ -51,7 +56,8 @@ of safety cylinders, or when the same ID is on two lines (pick one sketch's line
    `%APPDATA%\Autodesk\Autodesk Fusion 360\API\AddIns\SafetyCylinders`.
 3. In Fusion: **Utilities → ADD-INS → Scripts and Add-Ins → Add-Ins**, select
    **SafetyCylinders**, keep *Run on Startup* ticked, and press **Run**.
-4. The button appears in **PSI → Implant**, or in **Solid → Create** without the PSI tab.
+4. The button appears in the **PSI** toolbar tab, **Implant** panel (next to the Solid,
+   Surface, Mesh… tabs at the top).
 
 No extra Python packages are needed.
 
