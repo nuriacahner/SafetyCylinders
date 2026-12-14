@@ -1,0 +1,13 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "addin",
+    "id": "2d7e5b18-94c3-4f61-8a0e-6b3f9c27d851",
+    "author": "Núria Cahner",
+    "description": {
+        "": "Safety Cylinders: one solid safety cylinder per tagged trajectory line (original diameter x factor), named after the tag. PSI > Implant."
+    },
+    "version": "0.2.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
